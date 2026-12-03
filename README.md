@@ -46,7 +46,7 @@ Desenvolvedor Full Stack em Brasília, construindo produtos digitais da interfac
     <td width="50%" valign="top">
       <a href="https://app.risca.tech/"><img src="./assets/projetos/risca.webp" alt="Print da tela de entrada do app Risca" width="100%" /></a>
       <h3>✍️ Risca — App</h3>
-      <sub>Painel pessoal · produto próprio · nov/2026</sub>
+      <sub>Painel pessoal · produto · nov/2026</sub>
       <p>Junta issues e PRs do GitHub, tasks do Jira e menções do Slack numa lista do dia que a Claude API ordena e explica. Monorepo com API Elysia, worker em Bun com BullMQ e tempo real via Redis + SSE.</p>
       <p><sub><b>Stack:</b> Next.js · Elysia · Bun · Drizzle · PostgreSQL · Redis · Claude API</sub></p>
       <p><a href="https://app.risca.tech/">🌐 app.risca.tech</a></p>
