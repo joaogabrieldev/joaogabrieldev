@@ -414,9 +414,3 @@ Desenvolvedor Full Stack em Brasília, construindo produtos digitais da interfac
 [![E-mail](https://img.shields.io/badge/E--mail-Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:joaogabriel2r.profissional@hotmail.com)
 
 </div>
-
----
-
-<div align="center">
-Feito com ❤️, TypeScript e muito café.
-</div>
