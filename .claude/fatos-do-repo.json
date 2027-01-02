@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "facts": {
+    "render-do-readme-pela-rota-do-repo": {
+      "text": "`gh api markdown` responde 403; `gh api \"repos/joaogabrieldev/joaogabrieldev/readme?ref=<branch>\" -H 'Accept: application/vnd.github.html'` devolve o README renderizado.",
+      "critical": false,
+      "environment": "cloud",
+      "state": "candidate",
+      "confirmed_in": [
+        "2027-01-02T03:46"
+      ],
+      "contradiction_streak": 0,
+      "last_contradicted_in": null,
+      "evidence": [
+        "2027-01-02T03:46: gh api markdown -> HTTP 403; repos/.../readme?ref=<branch> -> 110 KB de HTML"
+      ]
+    }
+  },
+  "forgotten": {}
+}
