@@ -1,3 +1,7 @@
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=joaogabrieldev"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/hero/hero-light.svg" /><img src="./assets/hero/hero-dark.svg" width="100%" alt="João G. R. Rocha, desenhado em quadrados verdes" /></picture></a>
+</p>
+
 <div align="center">
 
 <!-- <h1>⚡Olá, eu sou o João!</h1>
@@ -29,7 +33,9 @@ Desenvolvedor Full Stack em Brasília, construindo produtos digitais da interfac
   <!-- [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=joaogabrieldev)](https://github.com/joaogabrieldev/github-readme-stats) -->
 </div>
 
-<img src="https://raw.githubusercontent.com/joaogabrieldev/joaogabrieldev/output/snake.svg" alt="Snake animation" />
+<p align="center">
+<img src="https://www.gitskins.com/api/section/heatmap?username=joaogabrieldev&theme=github-dark&variant=space-shooter&v=showcase-space-shooter-3" alt="João G. R. Rocha contribution Space Shooter" />
+</p>
 
 <h2 align="center" id="projetos">🚀 Projetos recentes</h2>
 
@@ -89,6 +95,33 @@ Desenvolvedor Full Stack em Brasília, construindo produtos digitais da interfac
     </td>
   </tr>
 </table>
+
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=joaogabrieldev"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/folio-hero?username=joaogabrieldev&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/folio-hero?username=joaogabrieldev&mode=dark&v=2026-11-11" width="100%" align="top" alt="João G. R. Rocha: Estudante de Engenharia de Software - UniCEUB - Desenvolvedor FullStack" /></picture></a>
+<a href="https://joaogabriel.dev"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/folio-bar?username=joaogabrieldev&title=joaogabriel.dev&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/folio-bar?username=joaogabrieldev&title=joaogabriel.dev&mode=dark&v=2026-11-11" width="100%" align="top" alt="Visit my website" /></picture></a>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/folio-title?username=joaogabrieldev&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/folio-title?username=joaogabrieldev&mode=dark&v=2026-11-11" width="100%" align="top" alt="Projects" /></picture>
+<a href="https://projeto-skilldrop.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/folio-feature?username=joaogabrieldev&r=projeto-skilldrop&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/folio-feature?username=joaogabrieldev&r=projeto-skilldrop&mode=dark&v=2026-11-11" width="100%" align="top" alt="projeto-skilldrop: Ferramenta web 100% client-side que converte arquivos .skill em .zip no próprio navegador — sem backend, sem upload e sem custo de infraestrutura." /></picture></a>
+<a href="https://github.com/joaogabrieldev/teste_intuitivecare"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/folio-card?username=joaogabrieldev&i=0&r=teste_intuitivecare&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/folio-card?username=joaogabrieldev&i=0&r=teste_intuitivecare&mode=dark&v=2026-11-11" width="50%" align="top" alt="teste_intuitivecare: TESTE DE ENTRADA PARA ESTAGIÁRIOS v2.0 - IntuitiveCare" /></picture></a><a href="https://projeto-kino.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/folio-card?username=joaogabrieldev&i=1&r=projeto-kino&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/folio-card?username=joaogabrieldev&i=1&r=projeto-kino&mode=dark&v=2026-11-11" width="50%" align="top" alt="projeto-kino: Projeto Kino - TMDB, Typescript, Next, React" /></picture></a>
+<a href="https://github.com/joaogabrieldev/teste_intuitivecare"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/folio-button?username=joaogabrieldev&r=teste_intuitivecare&title=code&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/folio-button?username=joaogabrieldev&r=teste_intuitivecare&title=code&mode=dark&v=2026-11-11" width="50%" align="top" alt="teste_intuitivecare on GitHub" /></picture></a><a href="https://projeto-kino.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/folio-button?username=joaogabrieldev&r=projeto-kino&title=site&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/folio-button?username=joaogabrieldev&r=projeto-kino&title=site&mode=dark&v=2026-11-11" width="25%" align="top" alt="projeto-kino: visit website" /></picture></a><a href="https://github.com/joaogabrieldev/projeto-kino"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/folio-button?username=joaogabrieldev&r=projeto-kino&title=stars&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/folio-button?username=joaogabrieldev&r=projeto-kino&title=stars&mode=dark&v=2026-11-11" width="25%" align="top" alt="projeto-kino on GitHub" /></picture></a>
+<a href="https://github.com/joaogabrieldev/brain"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/folio-card?username=joaogabrieldev&i=2&r=brain&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/folio-card?username=joaogabrieldev&i=2&r=brain&mode=dark&v=2026-11-11" width="50%" align="top" alt="brain: Repositório de skills autorais para agentes de IA como Claude Code e Cursor. Cada skill empacota um processo de trabalho testado em projetos reais, para que o agente execute a tarefa com método e critérios claros, com entrega em PT-BR e sem precisar do mesmo briefing a cada conversa." /></picture></a><a href="https://github.com/joaogabrieldev/server"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/folio-card?username=joaogabrieldev&i=3&r=server&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/folio-card?username=joaogabrieldev&i=3&r=server&mode=dark&v=2026-11-11" width="50%" align="top" alt="server: Back-End do Projeto da NLW Agents #20" /></picture></a>
+<a href="https://github.com/joaogabrieldev/brain"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/folio-button?username=joaogabrieldev&r=brain&title=code&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/folio-button?username=joaogabrieldev&r=brain&title=code&mode=dark&v=2026-11-11" width="50%" align="top" alt="brain on GitHub" /></picture></a><a href="https://github.com/joaogabrieldev/server"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/folio-button?username=joaogabrieldev&r=server&title=code&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/folio-button?username=joaogabrieldev&r=server&title=code&mode=dark&v=2026-11-11" width="50%" align="top" alt="server on GitHub" /></picture></a>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/folio-title?username=joaogabrieldev&title=More+projects&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/folio-title?username=joaogabrieldev&title=More+projects&mode=dark&v=2026-11-11" width="100%" align="top" alt="More projects" /></picture>
+<a href="https://github.com/joaogabrieldev/projeto-fintrack"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/folio-row?username=joaogabrieldev&r=projeto-fintrack&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/folio-row?username=joaogabrieldev&r=projeto-fintrack&mode=dark&v=2026-11-11" width="100%" align="top" alt="projeto-fintrack: Gerenciador de Gastos Pessoais - Next, React, Typescript, Next Router" /></picture></a>
+<a href="https://github.com/joaogabrieldev/projeto-airbnb"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/folio-row?username=joaogabrieldev&r=projeto-airbnb&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/folio-row?username=joaogabrieldev&r=projeto-airbnb&mode=dark&v=2026-11-11" width="100%" align="top" alt="projeto-airbnb: Projeto de Recriação da Página do AirBnb - Next.js, Typescript, React" /></picture></a>
+<a href="https://github.com/joaogabrieldev/exercicios-algoritmos-estrutura-de-dados"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/folio-row?username=joaogabrieldev&r=exercicios-algoritmos-estrutura-de-dados&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/folio-row?username=joaogabrieldev&r=exercicios-algoritmos-estrutura-de-dados&mode=dark&v=2026-11-11" width="100%" align="top" alt="exercicios-algoritmos-estrutura-de-dados: Exercicios da Matéria: Algoritmos e Estruturas de Dados" /></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/joaogabrieldev"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/folio-link?username=joaogabrieldev&title=GitHub&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/folio-link?username=joaogabrieldev&title=GitHub&mode=dark&v=2026-11-11" width="25%" align="top" alt="GitHub" /></picture></a>
+</p>
+
+<p align="center"><sub>Portfolio README made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=joaogabrieldev">GitSkins</a></sub></p>
 
 <div align="center">
 
