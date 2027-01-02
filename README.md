@@ -37,9 +37,9 @@ Desenvolvedor Full Stack em Brasília, construindo produtos digitais da interfac
 <img src="https://www.gitskins.com/api/section/heatmap?username=joaogabrieldev&theme=github-dark&variant=space-shooter&v=showcase-space-shooter-3" alt="João G. R. Rocha contribution Space Shooter" />
 </p>
 
-<h2 align="center" id="projetos">🚀 Projetos recentes</h2>
+<!-- <h2 align="center" id="projetos">🚀 Projetos recentes</h2> -->
 
-<table>
+<!-- <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://www.maquete.dev/"><img src="./assets/projetos/maquete.webp" alt="Print da landing page da Maquete" width="100%" /></a>
@@ -94,7 +94,7 @@ Desenvolvedor Full Stack em Brasília, construindo produtos digitais da interfac
       <p><a href="https://www.formiguinhasdaalegria.com.br/">🌐 formiguinhasdaalegria.com.br</a></p>
     </td>
   </tr>
-</table>
+</table> -->
 
 <p align="center">
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=joaogabrieldev"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/folio-hero?username=joaogabrieldev&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/folio-hero?username=joaogabrieldev&mode=dark&v=2026-11-11" width="100%" align="top" alt="João G. R. Rocha: Estudante de Engenharia de Software - UniCEUB - Desenvolvedor FullStack" /></picture></a>
